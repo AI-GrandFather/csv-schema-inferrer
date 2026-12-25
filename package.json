@@ -31,11 +31,18 @@
     "nodejs",
     "zero-dependency"
   ],
-  "author": "Mian Muhammad Athar",
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
   "license": "MIT",
-  "homepage": "https://atharbuilds.com",
+  "homepage": "https://github.com/AI-GrandFather/csv-schema-inferrer#readme",
   "engines": {
     "node": ">=20.0.0"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/csv-schema-inferrer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/csv-schema-inferrer/issues"
+  }
 }

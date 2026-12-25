@@ -1,5 +1,10 @@
 # csv-schema-inferrer
 
+[![CI](https://github.com/AI-GrandFather/csv-schema-inferrer/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/csv-schema-inferrer/actions/workflows/ci.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
+
 Zero-dependency streaming CSV, TSV, and JSONL schema inference, data-quality anomaly detection, multi-target schema code generation, and offline interactive HTML reporting for Node.js 20+.
 
 ## Why
