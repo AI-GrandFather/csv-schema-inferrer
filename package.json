@@ -1,6 +1,6 @@
 {
   "name": "csv-schema-inferrer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency streaming CSV/TSV/JSONL schema inference, data-quality anomaly hunter, multi-target code generator (PostgreSQL, SQLite, DuckDB, TypeScript, Zod, JSON Schema), and interactive HTML profiler.",
   "type": "module",
   "main": "./src/index.mjs",
@@ -44,5 +44,13 @@
   },
   "bugs": {
     "url": "https://github.com/AI-GrandFather/csv-schema-inferrer/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
 }

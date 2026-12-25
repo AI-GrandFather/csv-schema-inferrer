@@ -7,6 +7,16 @@
 
 Zero-dependency streaming CSV, TSV, and JSONL schema inference, data-quality anomaly detection, multi-target schema code generation, and offline interactive HTML reporting for Node.js 20+.
 
+![Terminal demo of csv-schema-inferrer](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/csv-schema-inferrer generate messy-ecommerce-orders.csv --format postgres
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Why
 
 Importing unknown CSV exports into PostgreSQL, DuckDB, SQLite, or TypeScript usually breaks on row 48,312: a currency string with commas, an unexpected `"twenty"` in an integer column, a ragged row, or UTF-8 mojibake. `csv-schema-inferrer` streams arbitrary files in constant memory, infers exact semantic types and distributions, pinpoints dirty rows by line number, validates files against JSON Schema, and generates ready-to-use DDL and runtime validators.
