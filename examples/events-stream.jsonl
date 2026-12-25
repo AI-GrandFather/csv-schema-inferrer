@@ -1,0 +1,6 @@
+{"event_id":"550e8400-e29b-41d4-a716-446655440001","event_type":"signup","user_email":"alice@example.com","latency_ms":42,"ok":true,"created_at":"2026-03-01T10:00:00Z"}
+{"event_id":"550e8400-e29b-41d4-a716-446655440002","event_type":"purchase","user_email":"bob@example.com","latency_ms":118,"ok":true,"created_at":"2026-03-01T10:05:00Z","amount_usd":"$49.99"}
+{"event_id":"550e8400-e29b-41d4-a716-446655440003","event_type":"signup","user_email":"carol@example.com","latency_ms":39,"ok":true,"created_at":"2026-03-01T10:12:00Z"}
+{"event_id":"550e8400-e29b-41d4-a716-446655440004","event_type":"refund","user_email":"dave@example.com","latency_ms":215,"ok":false,"created_at":"2026-03-01T10:19:00Z","amount_usd":"$19.99"}
+{"event_id":"550e8400-e29b-41d4-a716-446655440005","event_type":"purchase","user_email":"erin@example.com","latency_ms":88,"ok":true,"created_at":"2026-03-01T10:25:00Z","amount_usd":"$129.00"}
+{"event_id":"550e8400-e29b-41d4-a716-446655440006","event_type":"signup","user_email":"frank@example.com","latency_ms":51,"ok":true,"created_at":"2026-03-01T10:31:00Z"}

@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run test suite
+        run: npm test
+      - name: CLI smoke test
+        run: |
+          node bin/csv-schema-inferrer.mjs profile examples/messy-ecommerce-orders.csv --json > /dev/null
+          node bin/csv-schema-inferrer.mjs generate examples/messy-ecommerce-orders.csv --format postgres > /dev/null
+          node bin/csv-schema-inferrer.mjs generate examples/messy-ecommerce-orders.csv --format zod > /dev/null
+          node bin/csv-schema-inferrer.mjs report examples/messy-ecommerce-orders.csv --out /tmp/smoke-report.html

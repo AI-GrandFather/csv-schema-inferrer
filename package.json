@@ -1,0 +1,41 @@
+{
+  "name": "csv-schema-inferrer",
+  "version": "1.0.0",
+  "description": "Zero-dependency streaming CSV/TSV/JSONL schema inference, data-quality anomaly hunter, multi-target code generator (PostgreSQL, SQLite, DuckDB, TypeScript, Zod, JSON Schema), and interactive HTML profiler.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./parser": "./src/parser.mjs",
+    "./inferrer": "./src/inferrer.mjs",
+    "./anomalies": "./src/anomalies.mjs",
+    "./codegen": "./src/codegen.mjs",
+    "./validator": "./src/validator.mjs",
+    "./report-html": "./src/report-html.mjs"
+  },
+  "bin": {
+    "csv-schema-inferrer": "./bin/csv-schema-inferrer.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "keywords": [
+    "csv",
+    "schema-inference",
+    "data-quality",
+    "sql-generator",
+    "typescript",
+    "zod",
+    "json-schema",
+    "etl",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "Mian Muhammad Athar",
+  "license": "MIT",
+  "homepage": "https://atharbuilds.com",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {}
+}

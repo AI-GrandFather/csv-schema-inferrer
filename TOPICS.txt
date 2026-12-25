@@ -1,0 +1,10 @@
+csv
+schema-inference
+data-quality
+sql-generator
+typescript
+zod
+json-schema
+etl
+nodejs
+zero-dependency
