@@ -14,7 +14,7 @@
     "./report-html": "./src/report-html.mjs"
   },
   "bin": {
-    "csv-schema-inferrer": "./bin/csv-schema-inferrer.mjs"
+    "csv-schema-inferrer": "bin/csv-schema-inferrer.mjs"
   },
   "scripts": {
     "test": "node test/run.mjs"
@@ -40,7 +40,7 @@
   "dependencies": {},
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/csv-schema-inferrer.git"
+    "url": "git+https://github.com/AI-GrandFather/csv-schema-inferrer.git"
   },
   "bugs": {
     "url": "https://github.com/AI-GrandFather/csv-schema-inferrer/issues"
