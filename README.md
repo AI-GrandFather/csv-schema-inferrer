@@ -3,6 +3,7 @@
 [![CI](https://github.com/AI-GrandFather/csv-schema-inferrer/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/csv-schema-inferrer/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![npm](https://img.shields.io/npm/v/csv-schema-inferrer)](https://www.npmjs.com/package/csv-schema-inferrer)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
 
 Zero-dependency streaming CSV, TSV, and JSONL schema inference, data-quality anomaly detection, multi-target schema code generation, and offline interactive HTML reporting for Node.js 20+.
@@ -12,7 +13,7 @@ Zero-dependency streaming CSV, TSV, and JSONL schema inference, data-quality ano
 Run it without cloning or installing (Node.js 20 or newer):
 
 ```bash
-npx github:AI-GrandFather/csv-schema-inferrer generate messy-ecommerce-orders.csv --format postgres
+npx csv-schema-inferrer generate messy-ecommerce-orders.csv --format postgres
 ```
 
 [What changed in the latest version](CHANGELOG.md)
